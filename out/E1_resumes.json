@@ -1,0 +1,162 @@
+{
+ "S0 Troncature": {
+  "texte": "Le Secrétaire général des Nations Unies a été profondément attristé d'apprendre qu’un tremblement de terre a touché le Maroc et fait de nombreuses victimes dans la nuit de vendredi. [D1] « Les Nations Unies sont à la disposition du gouvernement pour le soutenir dans ses efforts de secours aux populations », a affirmé António Guterres dans une déclaration publiée samedi matin par son porte-parole, Stéphane Dujarric. [D1] Selon les rapports, un puissant séisme de magnitude 6,8 a frappé le Maroc à 22h11 dans la nuit du 8 septembre. [D1] L'épicentre se situe dans les montagnes du Haut Atlas, à 71 km au sud-ouest de Marrakech. [D1] La zone épicentrale n'est pas densément peuplée. [D1] Marrakech, qui compte 840.000 habitants, serait la ville la plus touchée. [D1] Selon les médias, plusieurs maisons se sont effondrées et d'autres bâtiments ont subi des dommages structurels. [D1] A minuit, le nombre de morts s'élevait, selon les médias nationaux, à au moins 820. [D1] Ce chiffre est susceptible d'augmenter au cours de la journée. [D1]",
+  "mots": 170,
+  "couverture": 0.29,
+  "divergences_preservees": 0,
+  "divergences_mentionnees": 2,
+  "n_facettes": 8,
+  "sources_citees": 1,
+  "redondance_max": 0.064,
+  "redondance_moy": 0.006,
+  "fidelite_extraits": "9/9",
+  "fidelite_valeurs": "0/0",
+  "temps_ms": 0.0,
+  "facettes": {
+   "G1_magnitude": "masquée",
+   "G3_profondeur": "absente",
+   "G4_morts": "masquée",
+   "G5_blesses": "absente",
+   "G6_population": "absente",
+   "G7_rang": "absente",
+   "G8_agadir": "absente",
+   "G9_repliques": "absente"
+  },
+  "variantes": {
+   "G1_magnitude": [
+    "6,8"
+   ],
+   "G3_profondeur": [],
+   "G4_morts": [
+    "820"
+   ],
+   "G5_blesses": [],
+   "G6_population": [],
+   "G7_rang": [],
+   "G8_agadir": [],
+   "G9_repliques": []
+  }
+ },
+ "S1 Centroïde+MMR": {
+  "texte": "Le Secrétaire général des Nations Unies a été profondément attristé d'apprendre qu’un tremblement de terre a touché le Maroc et fait de nombreuses victimes dans la nuit de vendredi. [D1] D’autres événements de magnitude de moment comprise entre 6,0 et 6,5 ont eu lieu en 1994, 2004 et 2016 dans la région septentrionale du Maroc (le Rif) située à environ 600 km au nord-est de la région du séisme du 8 septembre (Kariche et al 2018). [D3] Concernant la région affectée par le séisme du 8 septembre 2023, le séisme le plus important connu jusqu’alors est survenu en 1960, à environ 140 km au sud-ouest dans la région d’Agadir, avec une magnitude de 5,8. [D3] L'épicentre du séisme se trouve dans le Haut Atlas à 71,8 km au sud-ouest de Marrakech, dans la commune rurale d'Ighil, province d'Al Haouz, région de Marrakech-Safi. [D5]",
+  "mots": 143,
+  "couverture": 0.161,
+  "divergences_preservees": 0,
+  "divergences_mentionnees": 1,
+  "n_facettes": 8,
+  "sources_citees": 3,
+  "redondance_max": 0.162,
+  "redondance_moy": 0.063,
+  "fidelite_extraits": "4/4",
+  "fidelite_valeurs": "0/0",
+  "temps_ms": 1.6,
+  "facettes": {
+   "G1_magnitude": "absente",
+   "G3_profondeur": "absente",
+   "G4_morts": "absente",
+   "G5_blesses": "absente",
+   "G6_population": "absente",
+   "G7_rang": "absente",
+   "G8_agadir": "masquée",
+   "G9_repliques": "absente"
+  },
+  "variantes": {
+   "G1_magnitude": [],
+   "G3_profondeur": [],
+   "G4_morts": [],
+   "G5_blesses": [],
+   "G6_population": [],
+   "G7_rang": [],
+   "G8_agadir": [
+    "5,8"
+   ],
+   "G9_repliques": []
+  }
+ },
+ "S2 Regroupement": {
+  "texte": "Selon les rapports, un puissant séisme de magnitude 6,8 a frappé le Maroc à 22h11 dans la nuit du 8 septembre. [D1] L'épicentre se situe dans les montagnes du Haut Atlas, à 71 km au sud-ouest de Marrakech. [D1] Le 8 septembre 2023 à 23h11 heure locale (22h11 TU) un séisme de magnitude de moment 6,8 (estimation du service géologique des États-Unis - USGS) s’est produit au Maroc à 70 km au sud-ouest de Marrakech. [D3] Dans ce contexte, le site de Sidi Boulbra a fait l’objet d’un processus de sélection et de qualification ; ce site est situé sur la côte entre Safi et Essaouira, à 135 km de la région épicentrale du séisme du 8 septembre. [D3] M'hamed En-Nosse, Directeur des Opérations et Coordonnateur régional du Sauvetage et des Premiers Soins pour le Croissant-Rouge marocain dans la région de Marrakech-Safi, a déclaré : « Les volontaires du Croissant-Rouge marocain ont répondu à l'urgence dès les premières heures suivant le tremblement de terre. [D4]",
+  "mots": 165,
+  "couverture": 0.161,
+  "divergences_preservees": 0,
+  "divergences_mentionnees": 1,
+  "n_facettes": 8,
+  "sources_citees": 3,
+  "redondance_max": 0.21,
+  "redondance_moy": 0.048,
+  "fidelite_extraits": "5/5",
+  "fidelite_valeurs": "0/0",
+  "temps_ms": 100.1,
+  "facettes": {
+   "G1_magnitude": "masquée",
+   "G3_profondeur": "absente",
+   "G4_morts": "absente",
+   "G5_blesses": "absente",
+   "G6_population": "absente",
+   "G7_rang": "absente",
+   "G8_agadir": "absente",
+   "G9_repliques": "absente"
+  },
+  "variantes": {
+   "G1_magnitude": [
+    "6,8"
+   ],
+   "G3_profondeur": [],
+   "G4_morts": [],
+   "G5_blesses": [],
+   "G6_population": [],
+   "G7_rang": [],
+   "G8_agadir": [],
+   "G9_repliques": []
+  }
+ },
+ "S3 Hybride": {
+  "texte": "Points communs : Selon les rapports, un puissant séisme de magnitude 6,8 a frappé le Maroc à 22h11 dans la nuit du 8 septembre. [D1 ; voir aussi D2] L'épicentre se situe dans les montagnes du Haut Atlas, à 71 km au sud-ouest de Marrakech. [D1 ; voir aussi D2, D5] M'hamed En-Nosse, Directeur des Opérations et Coordonnateur régional du Sauvetage et des Premiers Soins pour le Croissant-Rouge marocain dans la région de Marrakech-Safi, a déclaré : « Les volontaires du Croissant-Rouge marocain ont répondu à l'urgence dès les premières heures suivant le tremblement de terre. [D4 ; voir aussi D2] Divergences : Magnitude (séisme de 1960) (sources en désaccord) : 5,8 [D3] ; 5,9 [D5]. Profondeur (sources en désaccord) : 11,6 km [D3] ; 26 km [D3] ; 12 à 24 km [D5]. Répliques (magnitude) (sources en désaccord) : 2,2 à 4,8 [D3] ; 4,9 [D5]. Morts (bilan évolutif) : 820 [D1, 9 sept.] ; 2.600 [D2, 11 sept.] ; 2 960 [D5, 27 sept.].",
+  "mots": 166,
+  "couverture": 0.161,
+  "divergences_preservees": 4,
+  "divergences_mentionnees": 5,
+  "n_facettes": 8,
+  "sources_citees": 5,
+  "redondance_max": 0.018,
+  "redondance_moy": 0.006,
+  "fidelite_extraits": "3/3",
+  "fidelite_valeurs": "10/10",
+  "temps_ms": 83.6,
+  "facettes": {
+   "G1_magnitude": "masquée",
+   "G3_profondeur": "préservée",
+   "G4_morts": "préservée",
+   "G5_blesses": "absente",
+   "G6_population": "absente",
+   "G7_rang": "absente",
+   "G8_agadir": "préservée",
+   "G9_repliques": "préservée"
+  },
+  "variantes": {
+   "G1_magnitude": [
+    "6,8"
+   ],
+   "G3_profondeur": [
+    "11,6 km",
+    "26 km",
+    "12 à 24 km"
+   ],
+   "G4_morts": [
+    "820",
+    "2 600",
+    "2 960"
+   ],
+   "G5_blesses": [],
+   "G6_population": [],
+   "G7_rang": [],
+   "G8_agadir": [
+    "5,8",
+    "5,9"
+   ],
+   "G9_repliques": [
+    "2,2 à 4,8",
+    "4,9"
+   ]
+  }
+ }
+}
